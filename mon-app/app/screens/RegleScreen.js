@@ -226,6 +226,7 @@ export default function RegleScreen() {
                     <View style={[styles.modalInfoContent, { padding: 28 }]}>
                         <Text style={styles.modalTitle}>Explication des règles personnalisées</Text>
                         <Text style={styles.modalText}>Ici, vous pouvez ajouter ce qu'on appelle des 'règles', c'est à dire, à tel score il se passe tel chose. Par exemple si le score est de 8-5, celui qui a 8 boit 8 gorgées et celui qui à 5 boit 5 gorgées ou encore, à 4-1, le premier qui dit le mot "Poésie" donne 1 gorgée à l'autre ect.</Text>
+                        <Text style={styles.modalText}>Si vous ajoutez une règle avec un score déjà présent dans une règle, à moins de désactiver l'autre règles, c'est la première qui sera prise en compte. Si vous mettez une règle sur un score d'égalité, c'est la règle de la rencontre qui sera prise en compte à moins de la désactiver</Text>
                         <ZoomPressable style={styles.confirmInfoBtn} onPress={() => setInfoModalVisible(false)}>
                             <Text style={styles.confirmInfoText}>OK</Text>
                         </ZoomPressable>
